@@ -1,5 +1,9 @@
 ### Creating a new React component API
 
+This prompt will bootstrap a new component API directory and setup most of your primitives and parts. **This is just a starting point. Do not ship this code as-is.** This prompt does _not_ setup the recipe and assumes you have already created and exposed it.
+
+#### Running the prompt
+
 > First, add the `.llms/create-react-component.md` file to your conversation context.
 
 ```bash
