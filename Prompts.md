@@ -30,3 +30,20 @@ This prompt will bootstrap a new component API directory and setup most of your 
 ```bash
 Using the `create-react-component` guide, create a new component named `ark-ui-api-name`
 ```
+
+---
+
+### Creating a new component API doc page
+
+This prompt will bootstrap a new component API docs page and setup the route meta. **This is just a starting point. Do not ship this code as-is.** 
+
+- This prompt does _not_ create examples or low-level API content.
+- This assumes the API already exists.
+
+#### Running the prompt
+
+> First, add the `.llms/create-doc-component-page.md` file to your conversation context.
+
+```bash
+Using the `create-doc-component-page` guide, create a new component page named `component-name` to showcase our React ComponentName component
+```
