@@ -1,3 +1,18 @@
+### Creating a new Preset Recipe
+
+This prompt will bootstrap a new slot recipe API and set some initial styles and variants that will need to be replaced to match the Cerberus Figma design. **This is just a starting point. Do not ship this code as-is.**
+
+- This prompt does _not_ setup the component API which relies on a recipe existing.
+- This prompt might not expose the API. Depending on the LLM you are using, it may skip this step.
+
+#### Running the prompt
+
+> First, add the `.llms/create-preset-recipe.md` file to your conversation context.
+
+```bash
+Using the `create-preset-recipe` guide, create a new slot recipe named `<arkComponent>`
+```
+
 ### Creating a new React component API
 
 This prompt will bootstrap a new component API directory and setup most of your primitives and parts. **This is just a starting point. Do not ship this code as-is.** 
