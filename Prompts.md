@@ -13,6 +13,9 @@ This prompt will bootstrap a new slot recipe API and set some initial styles and
 Using the `create-preset-recipe` guide, create a new slot recipe named `<arkComponent>`
 ```
 
+---
+
+
 ### Creating a new React component API
 
 This prompt will bootstrap a new component API directory and setup most of your primitives and parts. **This is just a starting point. Do not ship this code as-is.** 
