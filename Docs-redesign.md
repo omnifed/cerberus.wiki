@@ -13,8 +13,8 @@
 app/
   (marketing)/page.tsx            → landing
   docs/[[...slug]]/page.tsx       → all six sections, driven by content dir
+  blog/page.tsx                   → blog landing
   blog/[slug]/page.tsx            → blog
-  blog/page.tsx                   → blog index
 ```
 
 ### Content
