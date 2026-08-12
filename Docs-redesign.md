@@ -7,6 +7,16 @@
 - **Search:** Pagefind indexes built HTML in a post-build step; search UI is a lazy island.
 - **SEO:** per-page `generateMetadata`, `sitemap.ts`, `robots.ts`, JSON-LD, static OG images.
 
+### Project Structure
+
+```text
+app/*                  → route and render management (routing files only)
+content/*              → all markdown content
+components/*           → any shared components used to render templated routes
+lib/*                  → utilities for 3rd party libs
+lib/site-config.ts     → SEO Metadata config
+```
+
 ### App Structure
 
 ```text
@@ -19,7 +29,7 @@ app/
 
 ### Content
 
-Content is any markdown page that is expected to be rendered by a route path.
+Content is any markdown page that is expected to be rendered by a route path. Directory structure **matches the route path**.
 
 ```text
 content/
